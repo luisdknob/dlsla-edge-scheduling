@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler"
+type: software
+authors:
+  - family-names: "Dias Knob"
+    given-names: "Luis Augusto"
+  - family-names: "Kayser"
+    given-names: "Carlos Henrique"
+  - family-names: "Souza"
+    given-names: "Paulo Silas Severo de"
+  - family-names: "Ferreto"
+    given-names: "Tiago"
+repository-code: "https://github.com/luisdknob/dlsla-edge-scheduling"
+url: "https://doi.org/10.1145/3468737.3494100"
+license: Apache-2.0
+keywords:
+  - container scheduling
+  - edge computing
+  - genetic algorithm
+  - deployment latency
+  - service level agreement
+  - reproducibility
+preferred-citation:
+  type: conference-paper
+  title: "Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler"
+  authors:
+    - family-names: "Dias Knob"
+      given-names: "Luis Augusto"
+    - family-names: "Kayser"
+      given-names: "Carlos Henrique"
+    - family-names: "Souza"
+      given-names: "Paulo Silas Severo de"
+    - family-names: "Ferreto"
+      given-names: "Tiago"
+  year: 2021
+  collection-title: "2021 IEEE/ACM 14th International Conference on Utility and Cloud Computing (UCC)"
+  conference:
+    name: "2021 IEEE/ACM 14th International Conference on Utility and Cloud Computing (UCC)"
+  publisher:
+    name: "IEEE/ACM"
+  doi: "10.1145/3468737.3494100"
+  url: "https://doi.org/10.1145/3468737.3494100"
