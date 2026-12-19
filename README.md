@@ -4,6 +4,8 @@ This repository contains the ContainerSim experiments for UCC 2021. The study ev
 
 Luis Augusto Dias Knob, Carlos Henrique Kayser, Paulo Silas Severo de Souza, and Tiago Ferreto (2021). *Enforcing Deployment Latency SLA in Edge Infrastructures through Multi-objective Genetic Scheduler*. IEEE/ACM International Conference on Utility and Cloud Computing. [Paper](https://doi.org/10.1145/3468737.3494100)
 
+[UCC 2021 project page and reproduction guide](https://luisdknob.github.io/projects/ucc-2021/).
+
 ## Release Note
 
 > [!NOTE]
